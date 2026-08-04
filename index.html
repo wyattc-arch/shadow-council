@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><title>Shadow Council</title><link rel="stylesheet" href="styles.css"></head>
+<body><main class="app">
+  <header><a class="brand" href="/">SHADOW <b>COUNCIL</b></a><span id="connection" class="status">Connecting…</span></header>
+  <section id="home" class="card home"><p class="eyebrow">Social strategy for 5–10 players</p><h1>Trust is<br><em>a weapon.</em></h1><p>Build a government, enact your agenda, and discover who is hiding in the council.</p><div class="actions"><button id="newRoom">Create room</button><div class="join"><input id="roomCode" maxlength="5" placeholder="ROOM CODE" aria-label="Room code"><button id="joinRoom">Join</button></div></div><small>Each player joins from their own phone or computer.</small></section>
+  <section id="lobby" class="card hidden"><p class="eyebrow">Private room</p><h2>Room <strong id="code"></strong></h2><p class="copy">Share this code with everyone playing.</p><div id="players" class="players"></div><div id="hostControls" class="hidden"><label>Players <select id="playerCount"> <option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label><button id="startGame">Begin game</button></div><p id="lobbyNote" class="note"></p></section>
+  <section id="game" class="hidden">
+    <div class="topbar"><div><span class="label">Room</span><b id="gameCode"></b></div><div><span class="label">You are</span><b id="identity"></b></div><div><span class="label">Round</span><b id="round">1</b></div></div>
+    <div class="boards"><div class="board liberal"><h3>Reform agenda</h3><div id="libBoard" class="slots five"></div><small>Enact 5 to win</small></div><div class="board fascist"><h3>Shadow agenda</h3><div id="fasBoard" class="slots six"></div><small>Enact 6 to win</small></div></div>
+    <section class="table"><div id="government" class="government"></div><p id="message" class="message"></p><div id="action" class="action"></div></section>
+    <section><h3 class="section-title">Council</h3><div id="council" class="council"></div></section>
+    <section class="log"><h3>Record</h3><div id="events"></div></section>
+  </section>
+  <div id="toast" class="toast hidden"></div>
+</main><script src="game.js"></script></body></html>
